@@ -1,0 +1,13 @@
+[package]
+name = "image-compressor"
+version = "0.1.0"
+edition = "2024"
+description = "A Windows desktop tool for compressing images to a target file size"
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+eframe = { version = "0.33.3", default-features = false, features = ["accesskit", "default_fonts", "glow", "wayland", "x11"] }
+image = { version = "0.25.10", default-features = false, features = ["jpeg", "png", "webp"] }
+rfd = "0.17.2"
+tempfile = "3"
